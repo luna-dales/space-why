@@ -235,3 +235,11 @@ Observations came from Serial Monitor after the CSV capture limit.
 
 Two barometer read failures appeared in earlier console excerpts.
 Their cause remains unresolved.
+
+## Accelerometer calibration collection: Z-up
+File: data/CAL003.CSV
+Orientation: GY-521 components upward; horizontal estimated by eye.
+Assembly supported and left stationary during capture.
+Verified 60 samples, 13 columns, and 1000 ms acquisition intervals.
+Mean acceleration (m/s²): X=0.327783, Y=0.327850, Z=9.595900.
+Alignment uncertainty remains; no acceleration correction applied.

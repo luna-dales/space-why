@@ -1,0 +1,28 @@
+File: CAL003.CSV
+Rows: 60
+Columns: 13
+Sample range: 0 to 59
+Consecutive sample numbers: True
+Strictly increasing timestamps: True
+Interval min / mean / max (ms): 1000.000 / 1000.000 / 1000.000
+First-to-last sample span (s): 59.000
+
+Measurement,mean,sample_stddev,min,max
+pressure_mbar,1003.567333,0.078522,1003.360000,1003.740000
+temperature_c,28.920500,0.040103,28.850000,28.980000
+ax_mps2,0.327783,0.017194,0.299000,0.364000
+ay_mps2,0.327850,0.010573,0.304000,0.357000
+az_mps2,9.595900,0.016248,9.555000,9.629000
+gx_radps,-0.054589,0.000612,-0.055957,-0.053026
+gy_radps,0.015735,0.000672,0.014123,0.017054
+gz_radps,-0.016383,0.000614,-0.017853,-0.014922
+gx_radps_corrected,-0.002673,0.000612,-0.004040,-0.001109
+gy_radps_corrected,0.001485,0.000672,-0.000127,0.002804
+gz_radps_corrected,0.000250,0.000614,-0.001220,0.001711
+
+Mean acceleration magnitude (m/s^2): 9.607113
+
+All samples retained. Values analyzed as recorded.
+File contains raw and firmware-corrected gyro values.
+Variation includes noise, drift, and any actual movement.
+Gyro means estimate offsets only if the board was stationary.
